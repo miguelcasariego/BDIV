@@ -12,6 +12,18 @@
             "driver": "SQLite",
             "name": "moviebig",
             "database": "${workspaceFolder:BDIV}/data/moviebig.db"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "world",
+            "database": "${workspaceFolder:BDIV}/data/world.db"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "crash",
+            "database": "${workspaceFolder:BDIV}/data/crash.db"
         }
     ]
 }
